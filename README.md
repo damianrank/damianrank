@@ -14,8 +14,8 @@ This site serves as a live record of my technical labs, architectural designs, a
 *(Below is where I document my hands-on coursework and independent labs.)*
 
 ### Semester 1:
-* Creating a basic Firewall within Linux to deny or approve certain packets. 
-* Created multiple different server services including DNS, DHCP, and more
+* Created a security proposal for a "company"
+* Composed a security audit of a school (inside and outside)
 
 ### Semester 2: 
 * *Projects coming soon...*
