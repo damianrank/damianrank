@@ -8,9 +8,7 @@ Tools & Hardware Used: Linux VMs (CentOS version 9 & MintOS Version 22)
 ## 1. Scenario & Objective
 # In a class at CVTC called Linux 2, I was presented with a VM for a Linux OS where I used CentOS as my server and MintOS as a client machine. During the duration of my time within that class I went through different configuration steps to configure some or the more basic and known server services with some being DNS, DHCP, Firewall configs, and more.
 
-## 2. Architecture & Design-
-  [Finished Diagram](Security Project - Copy.pdf) 
-*The finished version of what I created for the hypothecial company*
+
 
 ## 3. Methodology & Execution
 *Document the core steps you took to complete the objective. Focus on the **why**, not just the **what**. Do not dump every single command you typed—capture the important decisions.*
