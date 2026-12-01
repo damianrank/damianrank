@@ -18,9 +18,9 @@
 
 1. **Initial Assessment:** The key ares I examinded were the exterior first. Where could someone try and enter? Where are areas that are needed to be easily accessible by public vs private, and emergency exits. 
    * *Observation:* I saw that their was only one door at the production floor if you were near the loading docks which meant that was an emergency exit and that one camera would be good to watch just that entry point as well as the loading bays that were watched by even more camera.
-2. **Configuration / Execution:** [What changes did you make?]
-   * *Reasoning:* [Why did you configure it this way?]
-3. **Validation:** [How did you prove it worked?]
+2. **Configuration / Execution:** I looked for entries and other areas within production floor that were in the blind.
+   * *Reasoning:* To make sure that checking where people came from and where they went was caught on camera. 
+3. **Validation:** I examined the range of the cameras and placed them so that they could depicture what was going on. 
 
 ## 4. Challenges & Troubleshooting
 *Originally, I created the "perfect" layout for where cameras were going to be located with every part of the facility in and out completely under surveilence when I noticed that the budget was already reached with just cameras. So then I had to cut back in areas. I had to find where key entry areas were and focused there, and create room for other detection and main equipment purchases. 
