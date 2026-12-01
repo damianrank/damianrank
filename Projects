@@ -9,11 +9,9 @@
 ## 1. Scenario & Objective
 *This project was based off of a hypothetical company that was looking to expand out from their origianl smaller building in to a more currettish building. They created a proposalj and "sent" it out to us students for an inquiry of creating a security foundation and infastructure. We would go off of their budget, which was $75K at the time, and use different surveilence, detection, prevention, and more security tools to make sure that their buidling and surrounding it used the up-to-date security.*
 
-## 2. Architecture & Design
-*Security Project - Copy.pdf
-
-![Insert Image Description Here](image-link-goes-here.jpg)
-*Caption: Network topology created in Draw.io showing VLAN 10 (Internal) and VLAN 20 (Guest).*
+## 2. Architecture & Design-
+  [Finished Diagram](Security Project - Copy.pdf) 
+*The finished version of what I created for the hypothecial company*
 
 ## 3. Methodology & Execution
 *Since this was new to me and creating it from scratch was going to be difficult, I did some research and used references from other manufacturing plants did. I asked people I knew where they saw differnet cameras in their facility, since the company was a manufacturing plant, and used my learnings within class to determine whether this had good, great, or needs work of coverage and kept key areas of breakins at a higher of security while staying below the intended budget. 
